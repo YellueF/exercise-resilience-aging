@@ -1,0 +1,11 @@
+jupyterlab
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
+xgboost
+lightgbm

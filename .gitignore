@@ -1,0 +1,15 @@
+data/
+results/
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.pkl
+*.pickle
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
+.idea/
+.vscode/
